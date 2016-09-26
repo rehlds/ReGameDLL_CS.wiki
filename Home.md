@@ -1,2 +1,2 @@
-### Navigation
+### Resources
 * [Entity List](Entity-List)
