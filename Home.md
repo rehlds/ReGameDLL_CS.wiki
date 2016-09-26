@@ -1,2 +1,2 @@
 ### Resources
-* [Entity List](List of CS entities)
+* [List of CS entities](List of CS entities)
