@@ -30,7 +30,7 @@
                         <li>1:	"Monsters": If set, monsters can trigger this.</li>
                         <li>2:	"No clients": If set, players won't be able to trigger this.</li>
                         <li>4:	"Pushables": If set, func_pushable entities can trigger this.</li>
-                        <li>64: "No reset on New Round": If set, trigger_once will not be reset on new round.</li>
+                        <li>64: "No reset on New Round": If set, trigger_once will not be reset on new round also removes itself after it has been triggered (touched by a qualifying entity) once.</li>
                 </ul>
         </td>
     </tr>
