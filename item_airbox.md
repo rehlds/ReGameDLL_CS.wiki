@@ -7,7 +7,7 @@
 		</td>
 		<td>
 			<h3>Description</h3>
-			<ul>The entity many similar as armoury_entity and spawns a counter-strike weapon, but if the entity is not placed on the ground, it will floating. You can make any weapon with this entity as long as its for cs.</ul>
+			<ul>This an entity is similar to armoury_entity and spawns a counter-strike weapon, but if the entity is not placed on the ground, it will floating. You can make any weapon with this entity as long as its for cs.</ul>
 			<h3>Properties</h3>
 				<ul>
 					<blockquote>
