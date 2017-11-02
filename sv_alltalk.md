@@ -51,7 +51,7 @@ Every column contains teams and check mark (or :x:) determinants whether team in
  | Team* | Alive CT | Alive T  | Dead CT | Dead T  | Spectator |
  | :------- | :------: | :------: | :-----: | :-----: | :-------: |
  | Alive CT | :white_check_mark: | :white_check_mark: | :x:                | :x:                | :x:                |
- | Alive T  | :white_check_mark: | :white_check_mark: | :x:                | :white_check_mark: | :x:                |
+ | Alive T  | :white_check_mark: | :white_check_mark: | :x:                | :x:                | :x:                |
  | Dead CT  | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |                                               
  | Dead T   | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | 
  | Spectator| :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
