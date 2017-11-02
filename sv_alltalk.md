@@ -5,53 +5,53 @@ Every column contains teams and check mark (or :x:) determines whether team in t
 
 ### sv_alltalk "0"
 
- | Team     | Alive CT | Alive T | Dead CT | Dead T | Spectator |
- | :------- | :------: | :------: | :-----: | :-----: | :-------: |
- | Alive CT | :white_check_mark: | :x:                | :x:                | :x:                | :x:                |
- | Alive T  | :x:                | :white_check_mark: | :x:                | :x:                | :x:                |
- | Dead CT  | :white_check_mark: | :x:                | :white_check_mark: | :x:                | :x:                |
- | Dead T   | :x:                | :white_check_mark: | :x:                | :white_check_mark: | :x:                |
- | Spectator| :x:                | :x:                | :x:                | :x:                | :white_check_mark: |
+ |Team|Alive CT :speaking_head:|Alive T :speaking_head:|Dead CT :speaking_head:|Dead T :speaking_head:|Spectator :speaking_head:|
+ | -------------:  | :------: | :------: | :-----: | :-----: | :-------: |
+ | Alive CT :ear: | :white_check_mark: | :x: | :x: | :x: | :x: |
+ | Alive T :ear:  | :x: | :white_check_mark: | :x: | :x: | :x: |
+ | Dead CT :ear:  | :white_check_mark: | :x: | :white_check_mark: | :x: | :x: |
+ | Dead T :ear:   | :x: | :white_check_mark: | :x: | :white_check_mark: | :x: |
+ | Spectator :ear:| :x:               | :x: | :x: | :x: | :white_check_mark: |
 
 
 ### sv_alltalk "1"
 
- | Team     | Alive CT | Alive T | Dead CT | Dead T | Spectator |
- | :------- | :------: | :------: | :-----: | :-----: | :-------: |
- | Alive CT | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
- | Alive T  | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
- | Dead CT  | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
- | Dead T   | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
- | Spectator| :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
+ |Team|Alive CT :speaking_head:|Alive T :speaking_head:|Dead CT :speaking_head:|Dead T :speaking_head:|Spectator :speaking_head:|
+ | --------: | :------: | :------: | :-----: | :-----: | :-------: |
+ | Alive CT :ear: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
+ | Alive T :ear: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
+ | Dead CT :ear: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
+ | Dead T :ear:  | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
+ | Spectator :ear: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 
 
 ### sv_alltalk "2"
 
- | Team     | Alive CT | Alive T | Dead CT | Dead T | Spectator |
- | :------- | :------: | :------: | :-----: | :-----: | :-------: |
- | Alive CT | :white_check_mark: | :x:                | :white_check_mark: | :x:                | :x:                |
- | Alive T  | :x:                | :white_check_mark: | :x:                | :white_check_mark: | :x:                |
- | Dead CT  | :white_check_mark: | :x:                | :white_check_mark: | :x:                | :x:                |
- | Dead T   | :x:                | :white_check_mark: | :x:                | :white_check_mark: | :x:                |
- | Spectator| :x:                | :x:                | :x:                | :x:                | :white_check_mark: |
+ |Team|Alive CT :speaking_head:|Alive T :speaking_head:|Dead CT :speaking_head:|Dead T :speaking_head:|Spectator :speaking_head:|
+ | --------: | :------: | :------: | :-----: | :-----: | :-------: |
+ | Alive CT :ear: | :white_check_mark: | :x: | :white_check_mark: | :x: | :x: |
+ | Alive T :ear:  | :x: | :white_check_mark: | :x: | :white_check_mark: | :x: |
+ | Dead CT :ear: | :white_check_mark: | :x: | :white_check_mark: | :x: | :x: |
+ | Dead T :ear:  | :x: | :white_check_mark: | :x: | :white_check_mark: | :x: |
+ | Spectator :ear: | :x: | :x: | :x: | :x: | :white_check_mark: |
 
 
 ### sv_alltalk "3"
 
- | Team* | Alive CT | Alive T  | Dead CT | Dead T  | Spectator |
- | :------- | :------: | :------: | :-----: | :-----: | :-------: |
- | Alive CT | :white_check_mark: | :x:                | :white_check_mark: | :x:                | :x:                |
- | Alive T  | :x:                | :white_check_mark: | :x:                | :white_check_mark: | :x:                |
- | Dead CT  | :white_check_mark: | :x:                | :white_check_mark: | :x:                | :x:                |
- | Dead T   | :x:                | :white_check_mark: | :x:                | :white_check_mark: | :x:                |
- | Spectator| :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
+ |Team|Alive CT :speaking_head:|Alive T :speaking_head:|Dead CT :speaking_head:|Dead T :speaking_head:|Spectator :speaking_head:|
+ | --------: | :------: | :------: | :-----: | :-----: | :-------: |
+ | Alive CT :ear: | :white_check_mark: | :x: | :white_check_mark: | :x: | :x: |
+ | Alive T :ear: | :x: | :white_check_mark: | :x: | :white_check_mark: | :x: |
+ | Dead CT :ear: | :white_check_mark: | :x: | :white_check_mark: | :x: | :x: |
+ | Dead T :ear: | :x: | :white_check_mark: | :x: | :white_check_mark: | :x: |
+ | Spectator :ear: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 
 ### sv_alltalk "4"
 
- | Team* | Alive CT | Alive T  | Dead CT | Dead T  | Spectator |
- | :------- | :------: | :------: | :-----: | :-----: | :-------: |
- | Alive CT | :white_check_mark: | :white_check_mark: | :x:                | :x:                | :x:                |
- | Alive T  | :white_check_mark: | :white_check_mark: | :x:                | :x:                | :x:                |
- | Dead CT  | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |                                               
- | Dead T   | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | 
- | Spectator| :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
+ |Team|Alive CT :speaking_head:|Alive T :speaking_head:|Dead CT :speaking_head:|Dead T :speaking_head:|Spectator :speaking_head:|
+ | --------: | :------: | :------: | :-----: | :-----: | :-------: |
+ | Alive CT :ear:| :white_check_mark: | :white_check_mark: | :x: | :x: | :x: |
+ | Alive T :ear:| :white_check_mark: | :white_check_mark: | :x: | :x: | :x: |
+ | Dead CT :ear:| :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |                                               
+ | Dead T :ear:| :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | 
+ | Spectator :ear:| :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
