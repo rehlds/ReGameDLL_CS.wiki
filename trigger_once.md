@@ -17,7 +17,7 @@
 						Delay before trigger - <i>(delay) (Integer)</i>
 						<ul>Usually the time in seconds before an entity should trigger its target (after being triggered itself).</ul>
 						<hr>
-						Target - <i>(target) (Integer)</i>
+						Target - <i>(target) (String)</i>
 						<ul>When an entity is activated, it triggers the entity with the name specified by Target.</ul>
 						<hr>
 						Master - <i>(master) (String)</i>
