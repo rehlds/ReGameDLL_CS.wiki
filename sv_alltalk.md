@@ -55,3 +55,13 @@ Every column contains teams and check mark (or :x:) determines whether team in t
  | Dead CT :ear:| :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |                                               
  | Dead T :ear:| :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | 
  | Spectator :ear:| :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
+
+### sv_alltalk "5"
+
+ |Team|Alive CT :speaking_head:|Alive T :speaking_head:|Dead CT :speaking_head:|Dead T :speaking_head:|Spectator :speaking_head:|
+ | --------: | :------: | :------: | :-----: | :-----: | :-------: |
+ | Alive CT :ear:| :white_check_mark: | :x: | :x: | :x: | :x: |
+ | Alive T :ear:| :x: | :white_check_mark: | :x: | :x: | :x: |
+ | Dead CT :ear:| :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |                                               
+ | Dead T :ear:| :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | 
+ | Spectator :ear:| :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
